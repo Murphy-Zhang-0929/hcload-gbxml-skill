@@ -533,7 +533,7 @@ def build_xml(data: dict[str, Any]) -> ET.Element:
 
     history = add(root, "DocumentHistory")
     program = add(history, "ProgramInfo", id="hcload-gbxml-skill")
-    add(program, "CompanyName", "KieCheil")
+    add(program, "CompanyName", "Murphy-Zhang-0929")
     add(program, "ProductName", "HCLoad-oriented gbXML parameter generator")
     add(program, "Version", VERSION)
     add(program, "Platform", "Cross-platform Python")

@@ -21,7 +21,7 @@
 要求 Python 3.10+：
 
 ```bash
-git clone https://github.com/KieCheil/hcload-gbxml-skill.git
+git clone https://github.com/Murphy-Zhang-0929/hcload-gbxml-skill.git
 cd hcload-gbxml-skill
 python scripts/build_hcload_gbxml.py examples/single_room.json output/single_room.xml
 ```

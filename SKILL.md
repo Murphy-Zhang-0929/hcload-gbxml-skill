@@ -2,7 +2,7 @@
 name: hcload-gbxml
 description: Generate building-parameter gbXML for HCLoad verification.
 version: 0.1.0
-author: KieCheil, Hermes Agent
+author: Murphy-Zhang-0929, Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
 metadata:

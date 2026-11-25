@@ -1,0 +1,852 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gbXML xmlns="http://www.gbxml.org/schema" temperatureUnit="C" lengthUnit="Meters" areaUnit="SquareMeters" volumeUnit="CubicMeters" useSIUnitsForResults="true" version="0.37">
+  <Campus id="campus-hcload">
+    <Location>
+      <Name>中国北京</Name>
+      <Latitude>39.904200</Latitude>
+      <Longitude>116.407400</Longitude>
+    </Location>
+    <Building id="bldg-test" buildingType="Office">
+      <Name>单房间测试楼</Name>
+      <Description>仅用于验证鸿业 gbXML 导入，不用于实际工程</Description>
+      <Area>20.000000</Area>
+      <BuildingStorey id="storey-1">
+        <Name>1楼层</Name>
+        <Level>0.000000</Level>
+        <PlanarGeometry>
+          <PolyLoop>
+            <CartesianPoint>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+            </CartesianPoint>
+            <CartesianPoint>
+              <Coordinate>5.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+            </CartesianPoint>
+            <CartesianPoint>
+              <Coordinate>5.000000</Coordinate>
+              <Coordinate>4.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+            </CartesianPoint>
+            <CartesianPoint>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>4.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+            </CartesianPoint>
+          </PolyLoop>
+        </PlanarGeometry>
+      </BuildingStorey>
+      <Space id="space-1001" spaceType="OfficeOpenPlan" zoneIdRef="zone-default" conditionType="HeatedAndCooled" buildingStoreyIdRef="storey-1" peopleScheduleIdRef="schedule-people" lightScheduleIdRef="schedule-lighting" equipmentScheduleIdRef="schedule-lighting">
+        <Name>1001[办公室]</Name>
+        <Description>导入验证测试；所有构造、K 值和室内参数均为测试值，实际项目必须重新校核</Description>
+        <PeopleNumber unit="NumberOfPeople">2.0</PeopleNumber>
+        <PeopleHeatGain unit="WattPerPerson" heatGainType="Total">131.88</PeopleHeatGain>
+        <PeopleHeatGain unit="WattPerPerson" heatGainType="Sensible">73.27</PeopleHeatGain>
+        <PeopleHeatGain unit="WattPerPerson" heatGainType="Latent">58.61</PeopleHeatGain>
+        <LightPowerPerArea unit="WattPerSquareMeter">10.0</LightPowerPerArea>
+        <EquipPowerPerArea unit="WattPerSquareMeter">15.0</EquipPowerPerArea>
+        <Area>20.000000</Area>
+        <Volume>60.000000</Volume>
+        <PlanarGeometry>
+          <PolyLoop>
+            <CartesianPoint>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+            </CartesianPoint>
+            <CartesianPoint>
+              <Coordinate>5.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+            </CartesianPoint>
+            <CartesianPoint>
+              <Coordinate>5.000000</Coordinate>
+              <Coordinate>4.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+            </CartesianPoint>
+            <CartesianPoint>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>4.000000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+            </CartesianPoint>
+          </PolyLoop>
+        </PlanarGeometry>
+        <ShellGeometry id="space-1001-shell" unit="Meters">
+          <ClosedShell>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+          </ClosedShell>
+        </ShellGeometry>
+        <SpaceBoundary surfaceIdRef="space-1001-wall-south">
+          <PlanarGeometry>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+          </PlanarGeometry>
+        </SpaceBoundary>
+        <SpaceBoundary surfaceIdRef="space-1001-wall-east">
+          <PlanarGeometry>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+          </PlanarGeometry>
+        </SpaceBoundary>
+        <SpaceBoundary surfaceIdRef="space-1001-wall-north">
+          <PlanarGeometry>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+          </PlanarGeometry>
+        </SpaceBoundary>
+        <SpaceBoundary surfaceIdRef="space-1001-wall-west">
+          <PlanarGeometry>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+          </PlanarGeometry>
+        </SpaceBoundary>
+        <SpaceBoundary surfaceIdRef="space-1001-roof">
+          <PlanarGeometry>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>3.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+          </PlanarGeometry>
+        </SpaceBoundary>
+        <SpaceBoundary surfaceIdRef="space-1001-floor">
+          <PlanarGeometry>
+            <PolyLoop>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>4.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+              <CartesianPoint>
+                <Coordinate>5.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+                <Coordinate>0.000000</Coordinate>
+              </CartesianPoint>
+            </PolyLoop>
+          </PlanarGeometry>
+        </SpaceBoundary>
+      </Space>
+    </Building>
+    <Surface id="space-1001-wall-south" surfaceType="ExteriorWall" constructionIdRef="construction-wall">
+      <Name>1001[办公室] 南外墙</Name>
+      <AdjacentSpaceId spaceIdRef="space-1001" />
+      <RectangularGeometry>
+        <Azimuth>180.000000</Azimuth>
+        <CartesianPoint>
+          <Coordinate>0.000000</Coordinate>
+          <Coordinate>0.000000</Coordinate>
+          <Coordinate>0.000000</Coordinate>
+        </CartesianPoint>
+        <Tilt>90.000000</Tilt>
+        <Height>3.000000</Height>
+        <Width>5.000000</Width>
+      </RectangularGeometry>
+      <PlanarGeometry>
+        <PolyLoop>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+        </PolyLoop>
+      </PlanarGeometry>
+      <Opening id="window-south" openingType="OperableWindow" windowTypeIdRef="window-double">
+        <Name>南外窗</Name>
+        <Description>外窗仅用于兼容性测试；鸿业重算稳定性尚未通过</Description>
+        <RectangularGeometry>
+          <Azimuth>180.000000</Azimuth>
+          <CartesianPoint>
+            <Coordinate>1.500000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.900000</Coordinate>
+          </CartesianPoint>
+          <Tilt>90.000000</Tilt>
+          <Height>1.500000</Height>
+          <Width>2.000000</Width>
+        </RectangularGeometry>
+        <PlanarGeometry>
+          <PolyLoop>
+            <CartesianPoint>
+              <Coordinate>1.500000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>0.900000</Coordinate>
+            </CartesianPoint>
+            <CartesianPoint>
+              <Coordinate>3.500000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>0.900000</Coordinate>
+            </CartesianPoint>
+            <CartesianPoint>
+              <Coordinate>3.500000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>2.400000</Coordinate>
+            </CartesianPoint>
+            <CartesianPoint>
+              <Coordinate>1.500000</Coordinate>
+              <Coordinate>0.000000</Coordinate>
+              <Coordinate>2.400000</Coordinate>
+            </CartesianPoint>
+          </PolyLoop>
+        </PlanarGeometry>
+      </Opening>
+    </Surface>
+    <Surface id="space-1001-wall-east" surfaceType="ExteriorWall" constructionIdRef="construction-wall">
+      <Name>1001[办公室] 东外墙</Name>
+      <AdjacentSpaceId spaceIdRef="space-1001" />
+      <RectangularGeometry>
+        <Azimuth>90.000000</Azimuth>
+        <CartesianPoint>
+          <Coordinate>5.000000</Coordinate>
+          <Coordinate>0.000000</Coordinate>
+          <Coordinate>0.000000</Coordinate>
+        </CartesianPoint>
+        <Tilt>90.000000</Tilt>
+        <Height>3.000000</Height>
+        <Width>4.000000</Width>
+      </RectangularGeometry>
+      <PlanarGeometry>
+        <PolyLoop>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+        </PolyLoop>
+      </PlanarGeometry>
+    </Surface>
+    <Surface id="space-1001-wall-north" surfaceType="ExteriorWall" constructionIdRef="construction-wall">
+      <Name>1001[办公室] 北外墙</Name>
+      <AdjacentSpaceId spaceIdRef="space-1001" />
+      <RectangularGeometry>
+        <Azimuth>0.000000</Azimuth>
+        <CartesianPoint>
+          <Coordinate>5.000000</Coordinate>
+          <Coordinate>4.000000</Coordinate>
+          <Coordinate>0.000000</Coordinate>
+        </CartesianPoint>
+        <Tilt>90.000000</Tilt>
+        <Height>3.000000</Height>
+        <Width>5.000000</Width>
+      </RectangularGeometry>
+      <PlanarGeometry>
+        <PolyLoop>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+        </PolyLoop>
+      </PlanarGeometry>
+    </Surface>
+    <Surface id="space-1001-wall-west" surfaceType="ExteriorWall" constructionIdRef="construction-wall">
+      <Name>1001[办公室] 西外墙</Name>
+      <AdjacentSpaceId spaceIdRef="space-1001" />
+      <RectangularGeometry>
+        <Azimuth>270.000000</Azimuth>
+        <CartesianPoint>
+          <Coordinate>0.000000</Coordinate>
+          <Coordinate>4.000000</Coordinate>
+          <Coordinate>0.000000</Coordinate>
+        </CartesianPoint>
+        <Tilt>90.000000</Tilt>
+        <Height>3.000000</Height>
+        <Width>4.000000</Width>
+      </RectangularGeometry>
+      <PlanarGeometry>
+        <PolyLoop>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+        </PolyLoop>
+      </PlanarGeometry>
+    </Surface>
+    <Surface id="space-1001-roof" surfaceType="Roof" constructionIdRef="construction-roof">
+      <Name>1001[办公室] 屋面</Name>
+      <AdjacentSpaceId spaceIdRef="space-1001" />
+      <RectangularGeometry>
+        <Azimuth>0.000000</Azimuth>
+        <CartesianPoint>
+          <Coordinate>0.000000</Coordinate>
+          <Coordinate>0.000000</Coordinate>
+          <Coordinate>3.000000</Coordinate>
+        </CartesianPoint>
+        <Tilt>0.000000</Tilt>
+        <Height>4.000000</Height>
+        <Width>5.000000</Width>
+      </RectangularGeometry>
+      <PlanarGeometry>
+        <PolyLoop>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>3.000000</Coordinate>
+          </CartesianPoint>
+        </PolyLoop>
+      </PlanarGeometry>
+    </Surface>
+    <Surface id="space-1001-floor" surfaceType="SlabOnGrade" constructionIdRef="construction-floor">
+      <Name>1001[办公室] 地面</Name>
+      <AdjacentSpaceId spaceIdRef="space-1001" />
+      <RectangularGeometry>
+        <Azimuth>0.000000</Azimuth>
+        <CartesianPoint>
+          <Coordinate>0.000000</Coordinate>
+          <Coordinate>0.000000</Coordinate>
+          <Coordinate>0.000000</Coordinate>
+        </CartesianPoint>
+        <Tilt>180.000000</Tilt>
+        <Height>4.000000</Height>
+        <Width>5.000000</Width>
+      </RectangularGeometry>
+      <PlanarGeometry>
+        <PolyLoop>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>4.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+          <CartesianPoint>
+            <Coordinate>5.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+            <Coordinate>0.000000</Coordinate>
+          </CartesianPoint>
+        </PolyLoop>
+      </PlanarGeometry>
+    </Surface>
+  </Campus>
+  <Zone id="zone-default">
+    <Name>默认空调分区</Name>
+    <Description>单房间测试分区</Description>
+  </Zone>
+  <Construction id="construction-wall">
+    <Name>测试外墙：砂浆+钢筋混凝土+EPS</Name>
+    <Description>20mm水泥砂浆+200mm钢筋混凝土+70mm EPS+20mm水泥砂浆；K=0.46 W/(㎡·K)</Description>
+    <LayerId layerIdRef="layer-wall" />
+    <U-value unit="WPerSquareMeterK">0.46</U-value>
+  </Construction>
+  <Construction id="construction-roof">
+    <Name>测试屋面：砂浆+钢筋混凝土+EPS</Name>
+    <Description>20mm水泥砂浆+100mm钢筋混凝土+80mm EPS+20mm水泥砂浆；K=0.45 W/(㎡·K)</Description>
+    <LayerId layerIdRef="layer-roof" />
+    <U-value unit="WPerSquareMeterK">0.45</U-value>
+  </Construction>
+  <Construction id="construction-floor">
+    <Name>测试地面：砂浆+混凝土+EPS</Name>
+    <Description>地面自定义构造和 K=1.00 仅用于测试；鸿业是否采用必须回读原生工程</Description>
+    <LayerId layerIdRef="layer-floor" />
+    <U-value unit="WPerSquareMeterK">1.0</U-value>
+  </Construction>
+  <Layer id="layer-wall">
+    <Description>外墙由外到内材料分层</Description>
+    <MaterialId materialIdRef="mat-mortar-ext" />
+    <MaterialId materialIdRef="mat-concrete-wall" />
+    <MaterialId materialIdRef="mat-eps-wall" />
+    <MaterialId materialIdRef="mat-mortar-int" />
+  </Layer>
+  <Layer id="layer-roof">
+    <Description>屋面由外到内材料分层</Description>
+    <MaterialId materialIdRef="mat-mortar-roof-ext" />
+    <MaterialId materialIdRef="mat-concrete-roof" />
+    <MaterialId materialIdRef="mat-eps-roof" />
+    <MaterialId materialIdRef="mat-mortar-roof-int" />
+  </Layer>
+  <Layer id="layer-floor">
+    <Description>地面材料分层</Description>
+    <MaterialId materialIdRef="mat-mortar-floor" />
+    <MaterialId materialIdRef="mat-concrete-floor" />
+    <MaterialId materialIdRef="mat-eps-floor" />
+  </Layer>
+  <Material id="mat-mortar-ext">
+    <Name>外墙外水泥砂浆20mm</Name>
+    <Thickness unit="Meters">0.02</Thickness>
+    <Conductivity unit="WPerMeterK">0.93</Conductivity>
+    <Density unit="KgPerCubicM">1800</Density>
+    <SpecificHeat unit="JPerKgK">1050</SpecificHeat>
+  </Material>
+  <Material id="mat-concrete-wall">
+    <Name>外墙钢筋混凝土200mm</Name>
+    <Thickness unit="Meters">0.2</Thickness>
+    <Conductivity unit="WPerMeterK">1.74</Conductivity>
+    <Density unit="KgPerCubicM">2500</Density>
+    <SpecificHeat unit="JPerKgK">920</SpecificHeat>
+  </Material>
+  <Material id="mat-eps-wall">
+    <Name>外墙EPS保温板70mm</Name>
+    <Thickness unit="Meters">0.07</Thickness>
+    <Conductivity unit="WPerMeterK">0.04</Conductivity>
+    <Density unit="KgPerCubicM">30</Density>
+    <SpecificHeat unit="JPerKgK">1400</SpecificHeat>
+  </Material>
+  <Material id="mat-mortar-int">
+    <Name>外墙内水泥砂浆20mm</Name>
+    <Thickness unit="Meters">0.02</Thickness>
+    <Conductivity unit="WPerMeterK">0.93</Conductivity>
+    <Density unit="KgPerCubicM">1800</Density>
+    <SpecificHeat unit="JPerKgK">1050</SpecificHeat>
+  </Material>
+  <Material id="mat-mortar-roof-ext">
+    <Name>屋面外水泥砂浆20mm</Name>
+    <Thickness unit="Meters">0.02</Thickness>
+    <Conductivity unit="WPerMeterK">0.93</Conductivity>
+    <Density unit="KgPerCubicM">1800</Density>
+    <SpecificHeat unit="JPerKgK">1050</SpecificHeat>
+  </Material>
+  <Material id="mat-concrete-roof">
+    <Name>屋面钢筋混凝土100mm</Name>
+    <Thickness unit="Meters">0.1</Thickness>
+    <Conductivity unit="WPerMeterK">1.74</Conductivity>
+    <Density unit="KgPerCubicM">2500</Density>
+    <SpecificHeat unit="JPerKgK">920</SpecificHeat>
+  </Material>
+  <Material id="mat-eps-roof">
+    <Name>屋面EPS保温板80mm</Name>
+    <Thickness unit="Meters">0.08</Thickness>
+    <Conductivity unit="WPerMeterK">0.04</Conductivity>
+    <Density unit="KgPerCubicM">30</Density>
+    <SpecificHeat unit="JPerKgK">1400</SpecificHeat>
+  </Material>
+  <Material id="mat-mortar-roof-int">
+    <Name>屋面内水泥砂浆20mm</Name>
+    <Thickness unit="Meters">0.02</Thickness>
+    <Conductivity unit="WPerMeterK">0.93</Conductivity>
+    <Density unit="KgPerCubicM">1800</Density>
+    <SpecificHeat unit="JPerKgK">1050</SpecificHeat>
+  </Material>
+  <Material id="mat-mortar-floor">
+    <Name>地面水泥砂浆40mm</Name>
+    <Thickness unit="Meters">0.04</Thickness>
+    <Conductivity unit="WPerMeterK">0.93</Conductivity>
+    <Density unit="KgPerCubicM">1800</Density>
+    <SpecificHeat unit="JPerKgK">1050</SpecificHeat>
+  </Material>
+  <Material id="mat-concrete-floor">
+    <Name>地面混凝土100mm</Name>
+    <Thickness unit="Meters">0.1</Thickness>
+    <Conductivity unit="WPerMeterK">1.74</Conductivity>
+    <Density unit="KgPerCubicM">2500</Density>
+    <SpecificHeat unit="JPerKgK">920</SpecificHeat>
+  </Material>
+  <Material id="mat-eps-floor">
+    <Name>地面EPS保温板30mm</Name>
+    <Thickness unit="Meters">0.03</Thickness>
+    <Conductivity unit="WPerMeterK">0.04</Conductivity>
+    <Density unit="KgPerCubicM">30</Density>
+    <SpecificHeat unit="JPerKgK">1400</SpecificHeat>
+  </Material>
+  <WindowType id="window-double">
+    <Name>测试中空Low-E外窗</Name>
+    <Description>K=2.40，SHGC=0.50，可见光透射比=0.70；鸿业映射尚未通过验收</Description>
+    <U-value unit="WPerSquareMeterK">2.4</U-value>
+    <SolarHeatGainCoeff unit="Fraction">0.5</SolarHeatGainCoeff>
+    <Transmittance unit="Fraction" type="Visible">0.7</Transmittance>
+  </WindowType>
+  <Schedule id="schedule-people" type="Fraction">
+    <Name>测试人员作息：8-18时</Name>
+    <YearSchedule id="schedule-people-year">
+      <BeginDate>2026-01-01</BeginDate>
+      <EndDate>2026-12-31</EndDate>
+      <WeekScheduleId weekScheduleIdRef="schedule-people-week" />
+    </YearSchedule>
+  </Schedule>
+  <WeekSchedule id="schedule-people-week" type="Fraction">
+    <Day dayType="All" dayScheduleIdRef="schedule-people-day" />
+  </WeekSchedule>
+  <DaySchedule id="schedule-people-day" type="Fraction">
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>1.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+  </DaySchedule>
+  <Schedule id="schedule-lighting" type="Fraction">
+    <Name>测试照明设备作息：8-18时</Name>
+    <YearSchedule id="schedule-lighting-year">
+      <BeginDate>2026-01-01</BeginDate>
+      <EndDate>2026-12-31</EndDate>
+      <WeekScheduleId weekScheduleIdRef="schedule-lighting-week" />
+    </YearSchedule>
+  </Schedule>
+  <WeekSchedule id="schedule-lighting-week" type="Fraction">
+    <Day dayType="All" dayScheduleIdRef="schedule-lighting-day" />
+  </WeekSchedule>
+  <DaySchedule id="schedule-lighting-day" type="Fraction">
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.800000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+    <ScheduleValue>0.000000</ScheduleValue>
+  </DaySchedule>
+  <DocumentHistory>
+    <ProgramInfo id="hcload-gbxml-skill">
+      <CompanyName>KieCheil</CompanyName>
+      <ProductName>HCLoad-oriented gbXML parameter generator</ProductName>
+      <Version>0.1.0</Version>
+      <Platform>Cross-platform Python</Platform>
+    </ProgramInfo>
+  </DocumentHistory>
+</gbXML>

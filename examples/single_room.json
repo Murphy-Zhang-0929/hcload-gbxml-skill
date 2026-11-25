@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "schedule_year": 2026,
+  "location": {
+    "name": "中国北京",
+    "latitude": 39.9042,
+    "longitude": 116.4074
+  },
+  "building": {
+    "id": "bldg-test",
+    "name": "单房间测试楼",
+    "type": "Office",
+    "description": "仅用于验证鸿业 gbXML 导入，不用于实际工程",
+    "storeys": [
+      {
+        "id": "storey-1",
+        "name": "1楼层",
+        "level": 0.0
+      }
+    ]
+  },
+  "zones": [
+    {
+      "id": "zone-default",
+      "name": "默认空调分区",
+      "description": "单房间测试分区"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "space-1001",
+      "name": "1001[办公室]",
+      "description": "导入验证测试；所有构造、K 值和室内参数均为测试值，实际项目必须重新校核",
+      "storey_id": "storey-1",
+      "zone_id": "zone-default",
+      "space_type": "OfficeOpenPlan",
+      "condition_type": "HeatedAndCooled",
+      "origin": [0.0, 0.0, 0.0],
+      "width": 5.0,
+      "depth": 4.0,
+      "height": 3.0,
+      "people": {
+        "count": 2.0,
+        "total_gain": 131.88,
+        "sensible_gain": 73.27,
+        "latent_gain": 58.61
+      },
+      "lighting_power_density": 10.0,
+      "equipment_power_density": 15.0,
+      "people_schedule": "schedule-people",
+      "light_schedule": "schedule-lighting",
+      "equipment_schedule": "schedule-lighting",
+      "exterior_walls": {
+        "south": "construction-wall",
+        "east": "construction-wall",
+        "north": "construction-wall",
+        "west": "construction-wall"
+      },
+      "roof": "construction-roof",
+      "floor": "construction-floor",
+      "openings": [
+        {
+          "id": "window-south",
+          "name": "南外窗",
+          "description": "外窗仅用于兼容性测试；鸿业重算稳定性尚未通过",
+          "wall": "south",
+          "type": "OperableWindow",
+          "window_type": "window-double",
+          "width": 2.0,
+          "height": 1.5,
+          "offset": 1.5,
+          "sill_height": 0.9
+        }
+      ]
+    }
+  ],
+  "constructions": [
+    {
+      "id": "construction-wall",
+      "name": "测试外墙：砂浆+钢筋混凝土+EPS",
+      "description": "20mm水泥砂浆+200mm钢筋混凝土+70mm EPS+20mm水泥砂浆；K=0.46 W/(㎡·K)",
+      "u_value": 0.46,
+      "layer_id": "layer-wall"
+    },
+    {
+      "id": "construction-roof",
+      "name": "测试屋面：砂浆+钢筋混凝土+EPS",
+      "description": "20mm水泥砂浆+100mm钢筋混凝土+80mm EPS+20mm水泥砂浆；K=0.45 W/(㎡·K)",
+      "u_value": 0.45,
+      "layer_id": "layer-roof"
+    },
+    {
+      "id": "construction-floor",
+      "name": "测试地面：砂浆+混凝土+EPS",
+      "description": "地面自定义构造和 K=1.00 仅用于测试；鸿业是否采用必须回读原生工程",
+      "u_value": 1.0,
+      "layer_id": "layer-floor"
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer-wall",
+      "description": "外墙由外到内材料分层",
+      "material_ids": ["mat-mortar-ext", "mat-concrete-wall", "mat-eps-wall", "mat-mortar-int"]
+    },
+    {
+      "id": "layer-roof",
+      "description": "屋面由外到内材料分层",
+      "material_ids": ["mat-mortar-roof-ext", "mat-concrete-roof", "mat-eps-roof", "mat-mortar-roof-int"]
+    },
+    {
+      "id": "layer-floor",
+      "description": "地面材料分层",
+      "material_ids": ["mat-mortar-floor", "mat-concrete-floor", "mat-eps-floor"]
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-mortar-ext",
+      "name": "外墙外水泥砂浆20mm",
+      "thickness": 0.02,
+      "conductivity": 0.93,
+      "density": 1800,
+      "specific_heat": 1050
+    },
+    {
+      "id": "mat-concrete-wall",
+      "name": "外墙钢筋混凝土200mm",
+      "thickness": 0.2,
+      "conductivity": 1.74,
+      "density": 2500,
+      "specific_heat": 920
+    },
+    {
+      "id": "mat-eps-wall",
+      "name": "外墙EPS保温板70mm",
+      "thickness": 0.07,
+      "conductivity": 0.04,
+      "density": 30,
+      "specific_heat": 1400
+    },
+    {
+      "id": "mat-mortar-int",
+      "name": "外墙内水泥砂浆20mm",
+      "thickness": 0.02,
+      "conductivity": 0.93,
+      "density": 1800,
+      "specific_heat": 1050
+    },
+    {
+      "id": "mat-mortar-roof-ext",
+      "name": "屋面外水泥砂浆20mm",
+      "thickness": 0.02,
+      "conductivity": 0.93,
+      "density": 1800,
+      "specific_heat": 1050
+    },
+    {
+      "id": "mat-concrete-roof",
+      "name": "屋面钢筋混凝土100mm",
+      "thickness": 0.1,
+      "conductivity": 1.74,
+      "density": 2500,
+      "specific_heat": 920
+    },
+    {
+      "id": "mat-eps-roof",
+      "name": "屋面EPS保温板80mm",
+      "thickness": 0.08,
+      "conductivity": 0.04,
+      "density": 30,
+      "specific_heat": 1400
+    },
+    {
+      "id": "mat-mortar-roof-int",
+      "name": "屋面内水泥砂浆20mm",
+      "thickness": 0.02,
+      "conductivity": 0.93,
+      "density": 1800,
+      "specific_heat": 1050
+    },
+    {
+      "id": "mat-mortar-floor",
+      "name": "地面水泥砂浆40mm",
+      "thickness": 0.04,
+      "conductivity": 0.93,
+      "density": 1800,
+      "specific_heat": 1050
+    },
+    {
+      "id": "mat-concrete-floor",
+      "name": "地面混凝土100mm",
+      "thickness": 0.1,
+      "conductivity": 1.74,
+      "density": 2500,
+      "specific_heat": 920
+    },
+    {
+      "id": "mat-eps-floor",
+      "name": "地面EPS保温板30mm",
+      "thickness": 0.03,
+      "conductivity": 0.04,
+      "density": 30,
+      "specific_heat": 1400
+    }
+  ],
+  "window_types": [
+    {
+      "id": "window-double",
+      "name": "测试中空Low-E外窗",
+      "description": "K=2.40，SHGC=0.50，可见光透射比=0.70；鸿业映射尚未通过验收",
+      "u_value": 2.4,
+      "shgc": 0.5,
+      "visible_transmittance": 0.7
+    }
+  ],
+  "schedules": [
+    {
+      "id": "schedule-people",
+      "name": "测试人员作息：8-18时",
+      "values": [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0]
+    },
+    {
+      "id": "schedule-lighting",
+      "name": "测试照明设备作息：8-18时",
+      "values": [0, 0, 0, 0, 0, 0, 0, 0, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0, 0, 0, 0, 0, 0]
+    }
+  ]
+}
